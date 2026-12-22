@@ -43,6 +43,9 @@ import numpy as np
 import torch
 from ultralytics import YOLO
 
+#スクリプトの import の後に次の行を追加します。各プロセスがOpenCVで全コアを使い合うのを防ぎます。
+cv2.setNumThreads(2)
+
 gi.require_version("Gst", "1.0")
 from gi.repository import Gst
 
