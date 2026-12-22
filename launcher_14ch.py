@@ -30,7 +30,12 @@ import pynvml
 #SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_int8_4k.py")
 #SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_int8_paced.py")
 #SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_int8_paced2.py")
-SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_4k_2.py")
+#SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_4k_2.py")
+#SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_4k_2_stat_fixed.py")
+#SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_yolo4_rtspout_4k_nv12.py")
+SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_yolo4_rtspout_4k_nv12_remap_2.py")
+#SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_4k_2_stat.py")
+#SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_yolo_off_20261222_1.py")
 #SCRIPT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gst_rtsp_view_1ch_yolo4_rtspout_4k_2_YOLO_OFF.py")
 URL_FMT = "rtsp://192.168.10.148:554/cvcam/{n:04d}/stream1"
 FIRST, LAST = 101, 114          # 0101..0114
